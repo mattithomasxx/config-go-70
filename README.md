@@ -1,0 +1,2 @@
+# config-go-70
+Read environmental parameter values in Go.
